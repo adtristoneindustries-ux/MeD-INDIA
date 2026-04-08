@@ -67,11 +67,83 @@ A professional multi-page website for medical admission guidance and counseling 
     └── logo/               # Logo files
 ```
 
-## 🚀 Setup Instructions
+## 🚀 How to Run the Project
 
-1. **Clone or Download** the project files
-2. **Open** `index.html` in a web browser
-3. **No build process required** - Pure HTML, CSS, JavaScript
+### Prerequisites
+- A modern web browser (Chrome, Firefox, Edge, Safari)
+- [Git](https://git-scm.com/) *(optional, for cloning)*
+- [VS Code](https://code.visualstudio.com/) with [Live Server](https://marketplace.visualstudio.com/items?itemName=ritwickdey.LiveServer) extension *(recommended)*
+
+---
+
+### Method 1: Direct File Open (Quickest)
+
+1. **Download** the project as a ZIP from GitHub and extract it
+2. Open the extracted folder
+3. Double-click `index.html` — it opens directly in your default browser
+
+> ⚠️ Some browser security policies may block local JS features. Use Method 2 for full functionality.
+
+---
+
+### Method 2: VS Code Live Server (Recommended)
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/your-username/MeD-INDIA.git
+   cd MeD-INDIA
+   ```
+2. **Open in VS Code**
+   ```bash
+   code .
+   ```
+3. Install the **Live Server** extension from the VS Code Extensions panel (`Ctrl+Shift+X`), search `Live Server`
+4. Right-click `index.html` in the Explorer panel → **Open with Live Server**
+5. The site opens at `http://127.0.0.1:5500/index.html`
+
+---
+
+### Method 3: Python Local Server
+
+1. **Clone or download** the project
+2. Open a terminal inside the project folder
+3. Run the server:
+   ```bash
+   # Python 3
+   python -m http.server 5500
+
+   # Python 2
+   python -m SimpleHTTPServer 5500
+   ```
+4. Open `http://localhost:5500` in your browser
+
+---
+
+### Method 4: Node.js `http-server`
+
+1. **Install http-server** globally *(one-time setup)*
+   ```bash
+   npm install -g http-server
+   ```
+2. Navigate to the project folder and run:
+   ```bash
+   http-server -p 5500
+   ```
+3. Open `http://localhost:5500` in your browser
+
+---
+
+### ✅ Verify Everything Works
+
+After running, confirm the following:
+- [ ] Navbar links navigate between all 8 pages
+- [ ] Hamburger menu works on mobile/small screen
+- [ ] GSAP animations trigger on scroll
+- [ ] Popup form appears after a few seconds
+- [ ] WhatsApp floating button is visible
+- [ ] Contact form submits *(requires EmailJS setup — see below)*
+
+> 💡 No build process, no npm install, no dependencies — it's pure HTML, CSS, and JavaScript.
 
 ## 📧 EmailJS Integration
 
